@@ -1,0 +1,6 @@
+{
+  "name": "NOCT V12 - 00_48 CÉREBRO REAL",
+  "description": "Terminal operacional autônomo com cérebro LUNA+NOCT 00_48, Chain-of-Thought e memória viva persistente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
